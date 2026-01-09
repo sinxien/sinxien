@@ -1,38 +1,30 @@
 
-<!--
-**sinxien/sinxien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 ## 👋 Hey there Kalibutan 🌎, I'm Yaxien!
 
-I'm a curious builder, empathetic communicator, and lifelong learner—currently transitioning from software engineering to business/data analysis and product support. I love blending creativity with technology, whether it's crafting heartfelt product copy, designing collaborative templates, or documenting my journey through playful storytelling.
+I’m a curious builder who loves untangling chaos with clarity and creativity. Whether it’s documenting workflows, designing playful templates, or crafting tools like Sinxien Notes, I enjoy turning complex processes into stories that feel human, approachable, and a little fun.
+
 
 ## 🏫 Education
 Bachelor of Science in Information Technology 
 Graduated: Cebu Institute of Technology - University 
 
 ## 💼 Experience
-- 👨‍💻 10+ years in PHP/MySQL development, system design, and technical problem-solving  
-- 🔭 Currently exploring Python, AWS, and data analysis for product support roles  
-- 🎨 Designed LinkedIn banners and headlines that reflect humility and readiness
+- 👨‍💻 10+ years in PHP/MySQL development, system design, and troubleshooting  
+- 🎨 Branding, design, and storytelling that reflect humility and authenticity  
+- 📖 Documentation and changelogs that make collaboration smoother and more transparent
 
 ## 🏆 Highlights
-- Built and documented a note-taking app from scratch (Sinxien Notes—origin story in progress!)  
-- Developed structured UML diagrams and project logs for onboarding prep
+- 🚀 Built and documented Sinxien Notes, a humble note-taking app for curious minds  
+- 🗂️ Created structured UML diagrams and onboarding guides to simplify teamwork
+
+## 🌱 Currently Exploring
+- Python for playful automation and analysis
+- AWS for curious experiments in scalability
+- Japanese language learning (because code and culture make a fun mix!)
 
 ## 🧃 Fun Fact
-I’m learning Japanese and Python at the same time—so if I ever say `こんにちは = print("Hello!")`, you’ll know why 😄
+Sometimes my code looks like this:  
+`こんにちは = print("Hello!")` — proof that learning languages can be playful 😄
 
 ## ➕ More About Me
 - 🎭 I love writing bios and READMEs that feel like origin stories... There's a [README tutorial](https://www.codedex.io/projects/make-a-github-profile-readme) from codedex
