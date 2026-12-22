@@ -35,7 +35,7 @@ Sometimes my code looks like this:
 
 ## 📫 Connect with me
 📫 Let's connect: [LinkedIn](https://www.linkedin.com/in/mcyaxpejana) | [daily.dev](https://app.daily.dev/yxn)  
-🛠️ Currently building: Sinxien Notes — a humble, heartfelt note-taking app for curious minds
+🛠️ Currently planning: Sinxien Notes — a humble, heartfelt note-taking app for curious minds
 
 ## 🧡 Fuel My Curiosity
 
