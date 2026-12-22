@@ -9,7 +9,7 @@ Bachelor of Science in Information Technology
 Graduated: Cebu Institute of Technology - University 
 
 ## 💼 Experience
-- 👨‍💻 10+ years in PHP/MySQL development, system design, and troubleshooting  
+- 👨‍💻 14+ years in PHP/MySQL development, system design, and troubleshooting  
 - 🎨 Branding, design, and storytelling that reflect humility and authenticity  
 - 📖 Documentation and changelogs that make collaboration smoother and more transparent
 
