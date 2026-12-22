@@ -32,7 +32,17 @@ Sometimes my code looks like this:
 - 🧡 I value authenticity, time, and meaningful communication  
 - 🌱 Always open to new challenges, platforms, and playful pivots
 
----
 
+## 📫 Connect with me
 📫 Let's connect: [LinkedIn](https://www.linkedin.com/in/mcyaxpejana) | [daily.dev](https://app.daily.dev/yxn)  
 🛠️ Currently building: Sinxien Notes — a humble, heartfelt note-taking app for curious minds
+
+## 🧡 Fuel My Curiosity
+
+I build, learn, and create because I genuinely enjoy it.
+
+If something I've shared has helped or inspired you,
+consider buying me a coffee. Every little gesture
+means a lot! ☕
+
+[Support Me on Buy Me a Coffee](https://buymeacoffee.com/yaxien)
